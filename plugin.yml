@@ -1,0 +1,19 @@
+name: DonutSpawners
+version: 1.0.0
+main: com.donutspawners.DonutSpawners
+api-version: '1.20'
+depend: [Vault]
+softdepend: [zShop]
+authors: [DonutDev]
+description: Virtual Stacked Spawners inspired by DonutSMP
+
+commands:
+  sell:
+    description: Preview and sell spawner drops from your inventory
+    usage: /sell [confirm]
+    permission: donutspawners.sell
+  donutspawner:
+    description: Admin commands for DonutSpawners
+    usage: /donutspawner give <player> <type> <amount>
+    permission: donutspawners.admin
+    
