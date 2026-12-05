@@ -1,0 +1,27 @@
+settings:
+  max-stack-size: 500
+  generation-interval-seconds: 15
+  require-silk-touch: true
+  max-storage-items-per-spawner: 64
+
+# Prices matching your zShop / notebook prices
+prices:
+  PORKCHOP: 5.0
+  BEEF: 6.0
+  LEATHER: 8.0
+  ROTTEN_FLESH: 2.0
+  BONE: 4.5
+  ARROW: 3.0
+  BLAZE_ROD: 25.0
+  IRON_INGOT: 35.0
+  POPPY: 2.0
+
+# XP generated per spawner per cycle
+xp-per-cycle:
+  PIG: 3
+  COW: 3
+  ZOMBIE: 5
+  SKELETON: 5
+  BLAZE: 10
+  IRON_GOLEM: 15
+  
